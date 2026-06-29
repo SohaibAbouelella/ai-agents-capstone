@@ -1,0 +1,20 @@
+{
+  "name": "google-stock-news-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to get the latest stock market news from Google News RSS",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "stock-news": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "ora": "^9.4.0",
+    "rss-parser": "^3.13.0"
+  }
+}
